@@ -1,9 +1,7 @@
 package main
 
-import (
-	"fmt"
-)
+import "fmt"
 
-func main() {
-	fmt.Println("Hello from Go!")
+func main()  {
+	fmt.Println("Mod building in Go for excutable package!")
 }

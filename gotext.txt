@@ -1,0 +1,18 @@
+Chapter 1:-
+package main
+import (
+  "fmt
+)
+
+func main() {
+  fmt.Println("first go structure!")
+}
+
+go run <file.go>
+
+1.2: Build an excutable appliaction:
+go build <file.go>
+./<excutable package>
+
+
+Chapter 2:- VARIABLES
